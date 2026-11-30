@@ -40,7 +40,7 @@ repos:
       - id: actionlint
         files: ^(\.github/workflows/|examples/)
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.32.0
+    rev: v1.33.1
     hooks:
       # Security audit of the CI config. --offline keeps it deterministic and
       # token-free (the online audits need a GitHub token).
